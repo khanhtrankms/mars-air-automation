@@ -1,0 +1,12 @@
+# Core Playwright dependencies
+playwright==1.42.0
+pytest-playwright==0.4.4
+
+# Environment management
+python-dotenv==1.0.1
+
+# Parallel test execution
+pytest-xdist==3.5.0
+
+# Reporting and test management
+pytest-html==4.1.1

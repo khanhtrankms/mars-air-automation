@@ -1,0 +1,8 @@
+promo_code,expected_msg
+TH2-MAR-518,Promotional code [code] used: 20% discount!
+RE3-AIR-429,Promotional code [code] used: 30% discount!
+TW4-XYZ-116,Promotional code [code] used: 40% discount!
+QA5-TST-320,Promotional code [code] used: 50% discount!
+MA6-FLY-208,Promotional code [code] used: 60% discount!
+123-ABC-123,"Sorry, code [code] is not valid"
+AF3-FJK-411,"Sorry, code [code] is not valid"
